@@ -1,0 +1,9 @@
+{
+  "name": "Opoola Baking and Cake Tools",
+  "short_name": "Opoola POS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#0f172a",
+  "icons": []
+}
